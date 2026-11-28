@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#-le-problème-du-client">Problème</a> ·
+  <a href="#-le-cas-dentreprise">Le cas</a> ·
   <a href="#-larchitecture">Architecture</a> ·
   <a href="#-démarrage-rapide">Démarrage</a> ·
   <a href="#-résultats-mesurés">Résultats</a> ·
@@ -23,14 +23,14 @@
 
 ---
 
-## 🎯 Le problème du client
+## 🎯 Le cas d'entreprise
 
 **ShopNord** *(entreprise fictive)* vend en ligne et dans 60 magasins, en France, en Belgique, en Suisse, au Québec, en Côte d'Ivoire, au Sénégal et au Maroc. Sa nouvelle plateforme Data part en production dans six semaines.
 
 > « On ne peut pas valider une plateforme avec 200 lignes faites à la main, et on n'a pas le droit d'utiliser nos vraies données clients. Il nous faut des millions de données réalistes, cohérentes entre elles, identiques pour toute l'équipe, et une façon simple de les régénérer. »
 > — *Head of Data, ShopNord*
 
-<p align="center"><img src="docs/images/enonce.png" alt="L'énoncé de la mission" width="85%"></p>
+<p align="center"><img src="docs/images/enonce.png" alt="L'énoncé du cas" width="85%"></p>
 
 **Les 7 critères de succès**
 
@@ -253,7 +253,7 @@ Détail et protocole : [docs/RESULTS.md](docs/RESULTS.md). Une durée mesurée v
 ---
 
 <p align="center">
-  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, Senior Data Engineer, j'accompagne les entreprises dans leurs projets Data &amp; IA.<br>
+  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, Senior Data Engineer, à titre personnel.<br>
   ShopNord est une entreprise fictive ; toutes les données sont synthétiques.<br>
-  DataHouz est une marque indépendante. Snowflake et Streamlit sont des marques de leurs propriétaires respectifs.</sub>
+  DataHouz est un projet personnel de partage de connaissances, indépendant de tout employeur. Snowflake et Streamlit sont des marques de leurs propriétaires respectifs.</sub>
 </p>
