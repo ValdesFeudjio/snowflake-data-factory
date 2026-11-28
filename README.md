@@ -253,7 +253,7 @@ Détail et protocole : [docs/RESULTS.md](docs/RESULTS.md). Une durée mesurée v
 ---
 
 <p align="center">
-  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, consultant Data et formateur Modern Data &amp; IA.<br>
+  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, Senior Data Engineer, j'accompagne les entreprises dans leurs projets Data &amp; IA.<br>
   ShopNord est une entreprise fictive ; toutes les données sont synthétiques.<br>
   DataHouz est une marque indépendante. Snowflake et Streamlit sont des marques de leurs propriétaires respectifs.</sub>
 </p>
