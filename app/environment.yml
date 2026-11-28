@@ -1,0 +1,7 @@
+# Paquets de l'app Data Factory (canal Snowflake Anaconda)
+name: app_environment
+channels:
+  - snowflake
+dependencies:
+  - pandas
+  - altair

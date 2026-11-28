@@ -1,0 +1,13 @@
+# Secrets et connexions locales : ne jamais versionner
+.env
+*.p8
+*.pem
+connections.toml
+config.toml.local
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Système
+.DS_Store

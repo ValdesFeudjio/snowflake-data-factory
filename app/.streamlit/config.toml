@@ -1,0 +1,8 @@
+# Thème DataHouz (même charte que les schémas et la Mission 05)
+[theme]
+base = "dark"
+primaryColor = "#29B5E8"
+backgroundColor = "#06121E"
+secondaryBackgroundColor = "#0A1B36"
+textColor = "#F4FAFF"
+font = "sans serif"
